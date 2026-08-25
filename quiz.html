@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Us.exe ♡</title><link rel="stylesheet" href="style.css"></head>
+<body class="game-page">
+<div class="bg-grid"></div><div class="scanlines"></div>
+<header class="topbar">
+  <a class="brand" href="index.html">♥ PROJECT POOKIE</a>
+  <div class="hud-center">US.EXE / RELATIONSHIP DIAGNOSTICS</div>
+  <div class="hud-right"><a href="index.html">EXIT ✕</a></div>
+</header>
+<main class="game-shell centered">
+  <div class="page-hero">
+    <div class="eyebrow">DIAGNOSTIC ROOM</div>
+    <h1>Relationship<br><em>exam.</em></h1>
+    <p>Extremely scientific. Absolutely not rigged.</p>
+  </div>
+  <div class="quiz-card glass-card">
+    <div class="quiz-progress"><span><b id="qNum">1</b> / <b id="qTotal">7</b></span><div><i id="qBar"></i></div></div>
+    <div class="quiz-icon" id="qIcon">🥺</div>
+    <h2 id="question">Loading…</h2>
+    <div id="answers" class="answers"></div>
+    <div id="quizResult" class="live-output" aria-live="polite"></div>
+  </div>
+  <div class="scanner glass-card">
+    <div class="eyebrow">BONUS PROTOCOL</div>
+    <h2>Are you still moody?</h2>
+    <p class="muted">This scanner has a suspiciously high success rate.</p>
+    <button class="arcade-btn hot" id="scanBtn" type="button">SCAN GIRLFRIEND.EXE</button>
+    <div id="scanOutput" class="live-output" aria-live="polite"></div>
+  </div>
+</main>
+<footer>Diagnosis: hopelessly in love. ♡</footer>
+<script src="data.js"></script><script src="games.js"></script><script src="app.js"></script>
+</body></html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#130915">
+<meta name="description" content="Project Pookie: a playable romantic arcade made for one very special girl.">
+<title>PROJECT POOKIE — Love Arcade</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-grid"></div><div class="scanlines"></div>
+<header class="hud">
+  <a class="brand" href="index.html"><span class="brand-heart">♥</span> PROJECT POOKIE</a>
+  <div class="hud-center"><span class="dot"></span><span>LOVE SYSTEM ONLINE</span></div>
+  <div class="hud-right"><span>LVL <b id="level">01</b></span><span>♡ <b id="score">000000</b></span></div>
+</header>
+
+<main id="app">
+<section class="arcade-hero screen" id="home">
+  <div class="hero-copy">
+    <div class="kicker">SEASON 03 • BUILD 08.25.26 • GIRLFRIEND EDITION</div>
+    <h1>WELCOME,<br><em>MY BABY.</em></h1>
+    <p>This is not a normal love website. It is a tiny arcade built for one specific girl who is apparently too cute to be left unsupervised.</p>
+    <div class="hero-buttons">
+      <button class="arcade-btn hot" data-scroll="games">START RAGEBAIT MODE <span>▶</span></button>
+      <button class="arcade-btn" data-scroll="love">SOFT MODE ♡</button>
+    </div>
+  </div>
+  <div class="hero-machine">
+    <div class="crt">
+      <div class="crt-glow">♥</div>
+      <span>INSERT<br>ONE<br>HUG</span>
+    </div>
+    <div class="coin">♡</div>
+  </div>
+</section>
+
+<section class="screen" id="games">
+  <div class="section-title"><span>01</span><h2>THE RAGEBAIT ARCADE</h2><p>Play the games. Lose your dignity. Gain affection.</p></div>
+  <div class="game-grid">
+    <a class="game-card game-pink" href="mood-whack.html">
+      <span class="game-number">GAME 01</span><strong>MOOD WHACK</strong><small>Hit the moody bubbles before they escape.</small><b>PLAY →</b>
+    </a>
+    <a class="game-card game-purple" href="button-runner.html">
+      <span class="game-number">GAME 02</span><strong>CATCH ME, BABY</strong><small>Try to catch the “I'm still mad” button.</small><b>PLAY →</b>
+    </a>
+    <a class="game-card game-blue" href="rage-wheel.html">
+      <span class="game-number">GAME 03</span><strong>RAGE WHEEL</strong><small>Spin for your next ridiculous boyfriend message.</small><b>SPIN →</b>
+    </a>
+    <a class="game-card game-gold" href="love-match.html">
+      <span class="game-number">GAME 04</span><strong>LOVE MATCH</strong><small>Match the pairs hidden in our tiny universe.</small><b>PLAY →</b>
+    </a>
+    <a class="game-card game-green" href="compliment-slot.html">
+      <span class="game-number">GAME 05</span><strong>COMPLIMENT SLOT</strong><small>Three reels. One dangerously cute result.</small><b>PULL →</b>
+    </a>
+    <a class="game-card game-red" href="court.html">
+      <span class="game-number">GAME 06</span><strong>POOKIE COURT</strong><small>Judge the case of Girlfriend vs. Boyfriend.</small><b>ENTER →</b>
+    </a>
+  </div>
+</section>
+
+<section class="screen love-room" id="love">
+  <div class="section-title"><span>02</span><h2>THE SOFT ROOM</h2><p>When the jokes stop, this is what's underneath them.</p></div>
+  <div class="soft-grid">
+    <article class="soft-card">
+      <div class="soft-icon">♥</div>
+      <h3>THE REAL ANSWER</h3>
+      <p>I love you. Not just when you're happy, not just when you're easy to talk to, and not just on good days. You get all of me, and I want all of you.</p>
+    </article>
+    <article class="soft-card">
+      <div class="soft-icon">∞</div>
+      <h3>NO MAXIMUM</h3>
+      <p>The score counter is intentionally broken. There is no sensible number for how much I love you.</p>
+      <button class="tiny-btn" id="loveTap" type="button">Tap for proof <span id="loveTapCount">0</span></button>
+    </article>
+    <article class="soft-card">
+      <div class="soft-icon">🫂</div>
+      <h3>EMERGENCY HUG</h3>
+      <p>For when the ragebait goes too far and girlfriend.exe needs a hug.</p>
+      <button class="tiny-btn" id="hugBtn" type="button">DEPLOY HUG</button>
+    </article>
+  </div>
+</section>
+
+<section class="screen vault-preview">
+  <div class="section-title"><span>03</span><h2>THE SECRET FLOOR</h2><p>There are files in here that were not approved for public release.</p></div>
+  <a class="big-portal" href="vault.html"><span>ACCESS CLASSIFIED ROOM</span><b>♥</b><small>authorization: boyfriend</small></a>
+</section>
+
+<section class="screen final-tease">
+  <div class="kicker">04 • ENDGAME</div>
+  <h2>Finish the arcade.</h2>
+  <p>Six games. One secret room. One final message.</p>
+  <a class="arcade-btn hot" href="finale.html">ENTER FINAL LEVEL →</a>
+</section>
+</main>
+
+<footer>PROJECT POOKIE • MADE FOR ONE GIRL • NO STOCK LOVE DETECTED</footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>

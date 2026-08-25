@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rage Lab ♡</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="game-page">
+<div class="bg-grid"></div><div class="scanlines"></div>
+<header class="topbar">
+  <a class="brand" href="index.html">♥ PROJECT POOKIE</a>
+  <div class="hud-center">RAGE LAB / MAINFRAME</div>
+  <div class="hud-right"><a href="index.html">EXIT ✕</a></div>
+</header>
+<main class="page-shell">
+<section class="page-hero">
+  <div class="eyebrow">RAGE LAB / EMOTIONAL ENGINEERING</div>
+  <h1>Okay, be mad.<br><em>I'm still going to tease you.</em></h1>
+  <p>Every control below was engineered to cause exactly one reaction: an eye roll followed by a tiny smile.</p>
+</section>
+
+<section class="lab-grid screen">
+  <article class="mood-panel glass-card">
+    <div class="meter-head"><span>MOOD DETECTOR</span><strong id="moodValue">87%</strong></div>
+    <div class="meter"><i id="moodBar"></i></div>
+    <div id="rageLine" class="giant-copy">Scanning for dramatic behavior…</div>
+    <div class="hero-buttons">
+      <button class="arcade-btn hot" id="annoyBtn" type="button">ANNOY ME MORE 😈</button>
+      <button class="arcade-btn" id="calmBtn" type="button">OKAY, HUG 🥺</button>
+    </div>
+    <div id="rageStatus" class="live-output" aria-live="polite"></div>
+  </article>
+
+  <article class="license">
+    <div class="license-mark">♥</div>
+    <div><small>SUBJECT</small><strong>THE CUTEST GIRL</strong></div>
+    <div><small>MOOD</small><strong>DRAMATIC</strong></div>
+    <div><small>STATUS</small><strong>STILL LOVED</strong></div>
+  </article>
+</section>
+
+<section class="screen">
+<div class="section-title"><span>ARCHIVE</span><h2>Click responsibly.</h2><p>Or don't. Your boyfriend clearly did not.</p></div>
+<div class="rage-cards">
+  <button class="glass-card rage-card" type="button" data-rage="You are NOT allowed to look this cute while being angry. That's cheating."><span>FILE 01</span><b>UNFAIR ADVANTAGE</b><small>decrypt</small></button>
+  <button class="glass-card rage-card" type="button" data-rage="I considered letting you win the argument. I lasted approximately four seconds."><span>FILE 02</span><b>CONFESSION</b><small>decrypt</small></button>
+  <button class="glass-card rage-card" type="button" data-rage="Your angry face has been reviewed by the boyfriend committee. Verdict: still cute."><span>FILE 03</span><b>VERDICT</b><small>decrypt</small></button>
+  <button class="glass-card rage-card" type="button" data-rage="Fine. You can be right. Come here first."><span>FILE 04</span><b>SURRENDER</b><small>decrypt</small></button>
+  <button class="glass-card rage-card" type="button" data-rage="I will absolutely continue annoying you because your reactions are my favorite entertainment."><span>FILE 05</span><b>REPEAT OFFENSE</b><small>decrypt</small></button>
+  <button class="glass-card rage-card" type="button" data-rage="Breaking news: boyfriend still has a massive crush on girlfriend. More at 9."><span>FILE 06</span><b>BREAKING NEWS</b><small>decrypt</small></button>
+</div>
+</section>
+
+<section class="screen">
+  <article class="scanner glass-card">
+    <div class="eyebrow">EMERGENCY SYSTEM</div>
+    <h2>Are you still moody?</h2>
+    <p class="muted">Pressing this may expose suspicious levels of cuteness.</p>
+    <button class="arcade-btn hot" id="scanBtn" type="button">SCAN BABY.EXE</button>
+    <div id="scanOutput" class="live-output" aria-live="polite"></div>
+  </article>
+</section>
+</main>
+<footer>Rage Lab complete. Emotional damage: affectionate. ♡</footer>
+<script src="data.js"></script><script src="games.js"></script><script src="app.js"></script>
+</body>
+</html>
